@@ -1,4 +1,4 @@
-# 🛡️ Home SOC Lab Portfolio
+# 🛡️ Home SOC Lab
 
 ![SOC Analyst](https://img.shields.io/badge/Role-SOC%20Analyst-blue?style=for-the-badge)
 ![SIEM](https://img.shields.io/badge/SIEM-Nexora-red?style=for-the-badge)
