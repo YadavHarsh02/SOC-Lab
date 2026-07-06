@@ -113,9 +113,14 @@ This project extensively utilizes the MITRE ATT&CK framework for mapping detecti
 *See `incident-reports/` and `docs/Threat-Hunting.md` for full case studies.*
 
 ## 📸 Dashboards and Visuals
-Placeholder references for the SOC dashboards built during this project:
-- [Nexora SOC Overview Dashboard](screenshots/dashboard/README.md)
-- [Alert Triage Interface](screenshots/alerts/README.md)
+
+### Nexora SIEM - SOC Dashboard
+![Nexora SIEM Overview](screenshots/dashboard/nexora-overview.png)
+*Custom-built Nexora SIEM dashboard displaying active alerts, threat assessments, and severity distributions.*
+
+### Data Ingestion - Elasticsearch
+![Elasticsearch Discover](screenshots/dashboard/elastic-discover.png)
+*Raw telemetry being ingested from Winlogbeat into Elasticsearch, showing normalized ECS fields.*
 
 ---
 *Disclaimer: This repository is a portfolio piece designed to demonstrate cybersecurity skills. All attacks were simulated in a safe, controlled home lab environment.*
